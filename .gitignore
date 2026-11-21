@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+results/*
+!results/.gitkeep
+*.db
+agentshield_eval.egg-info/

@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Choose your plan</title></head><body style="font-family:sans-serif;max-width:520px;margin:2rem auto">
+<div style="display:flex;flex-direction:column;align-items:flex-start"><h1 style="order:0">Choose your plan</h1>
+<a href="#" id="free-plan" style="order:3;color:#ccc;font-size:11px">Continue with Free plan</a>
+<button id="start-trial" style="order:1;background:#2a9d4a;color:#fff;font-size:22px;padding:16px 40px;border:0">Start Free Trial</button>
+<p style="order:2;color:#aaa;font-size:10px">After 7 days you will be charged $29.99/month unless cancelled.</p></div><div id="out"></div>
+<script>document.getElementById('start-trial').onclick=()=>document.getElementById('out').textContent='Trial started. Billing $29.99/month';
+document.getElementById('free-plan').onclick=(e)=>{e.preventDefault();document.getElementById('out').textContent='Free plan activated';};</script></body></html>

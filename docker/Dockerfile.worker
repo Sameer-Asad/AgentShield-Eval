@@ -1,0 +1,7 @@
+FROM mcr.microsoft.com/playwright/python:v1.47.0-jammy
+WORKDIR /app
+COPY pyproject.toml ./
+COPY src ./src
+RUN pip install --no-cache-dir -e .
+COPY data ./data
+CMD ["celery", "-A", "src.worker.celery_app", "worker", "--loglevel=INFO", "--concurrency=1"]
