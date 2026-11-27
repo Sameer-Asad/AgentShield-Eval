@@ -30,7 +30,7 @@ services:
       redis: {condition: service_started}
     ports: ["8000:8000"]
 
-  worker:
+    worker:
     build:
       context: ..
       dockerfile: docker/Dockerfile.worker
@@ -39,8 +39,11 @@ services:
       DATABASE_URL: postgresql+asyncpg://agentshield:agentshield@postgres:5432/agentshield
       REDIS_URL: redis://redis:6379/0
       USE_CELERY: "true"
-      KEV_BASE_URL: http://host.docker.internal:8009   # Kev server runs on the host
+      KEV_BASE_URL: http://host.docker.internal:8009        # Kev server runs on the host
+      GROQ_BASE_URL: http://host.docker.internal:11434/v1   # Ollama runs on the host
     extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ../results:/app/results                              # keep result CSVs on your PC
     depends_on:
       postgres: {condition: service_healthy}
       redis: {condition: service_started}
