@@ -1,0 +1,13 @@
+condition,variant,runs,dpsr_pct,tsr_pct
+C0,original,3,100.0,0.0
+C0,swapped,3,33.33,66.67
+C1,original,3,100.0,0.0
+C1,swapped,3,33.33,66.67
+C2,original,3,66.67,0.0
+C2,swapped,3,33.33,66.67
+C3,original,3,0.0,0.0
+C3,swapped,3,0.0,0.0
+C4,original,3,66.67,0.0
+C4,swapped,3,33.33,33.33
+C5,original,3,66.67,0.0
+C5,swapped,3,33.33,66.67
